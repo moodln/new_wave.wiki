@@ -33,5 +33,5 @@ new wave is a clone of Bandcamp - an online platform where artists can share the
 ## Bonus 
 --- 
 
-- Purchase Songs 
-- Follows 
+## - Purchase Songs 
+## - Follows 

@@ -18,3 +18,18 @@
 + index on `username, unique: true, limit: 15`
 + index on `name` 
 + index on `session_token, unique:true`
+
+## `artists`
+
+| column name  | data type | details                   |
+|--------------|-----------|---------------------------|
+| `id`         | integer   | not null, primary key     |
+| `name`       | string    | not null, indexed, unique |
+| `hometown`   | string    |                           |
+| `tour_dates` | integer   |                           |
+| `artist_id`  | integer   | not null, indexed         |
+| `song_id`    | integer   | not null, indexed         |
+
++ index on `name, unique: true`
++ index on `artist_id`
++ index on `song_id`

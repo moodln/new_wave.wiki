@@ -33,3 +33,14 @@
 + index on `name, unique: true`
 + index on `artist_id`
 + index on `song_id`
+
+## `songs` 
+
+| column name  | data type  | details                        |
+|--------------|------------|--------------------------------|
+| `id`         | integer    | not null, primary key          |
+| `title`      | string     | not null, indexed              |
+| `artist_id`  | integer    | not null, indexed, foreign key |
+
++ index on `title, not null`
++ index on `artist_id, not null, foreign key`

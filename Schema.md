@@ -21,18 +21,18 @@
 
 ## `artists`
 
-| column name  | data type | details                   |
-|--------------|-----------|---------------------------|
-| `id`         | integer   | not null, primary key     |
-| `name`       | string    | not null, indexed, unique |
-| `hometown`   | string    |                           |
-| `tour_dates` | integer   |                           |
-| `artist_id`  | integer   | not null, indexed         |
-| `song_id`    | integer   | not null, indexed         |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `name`       | string    | not null, indexed, unique      |
+| `hometown`   | string    |                                |
+| `tour_dates` | integer   |                                |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `song_id`    | integer   | not null, indexed, foreign key |
 
 + index on `name, unique: true`
-+ index on `artist_id`
-+ index on `song_id`
++ `user_id` references `users`
++ `song_id` references `songs`
 
 ## `songs` 
 
@@ -43,4 +43,4 @@
 | `artist_id`  | integer    | not null, indexed, foreign key |
 
 + index on `title, not null`
-+ index on `artist_id, not null, foreign key`
++ `artist_id` references `artists`

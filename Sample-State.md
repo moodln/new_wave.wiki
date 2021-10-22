@@ -54,12 +54,12 @@
           }
         }, 
         ui: {
-         `loading: true/false, `
-         `modal: true/false`
-        `}, `
-        `errors: {`
-         `login: ['Incorrect username/password combination!'],`
-        `songForm: ['Title cannot be blank'],`
-        `}, `
-        `session: { currentUserId: 25 }`
- `}`
+         loading: true/false, 
+         modal: true/false
+        }, 
+        errors: {
+         login: ['Incorrect username/password combination!'],
+        songForm: ['Title cannot be blank'],
+        }, 
+        session: { currentUserId: 25 }
+ }

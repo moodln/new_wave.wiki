@@ -1,9 +1,9 @@
- `{.        
-   entities: {.   
-      users: {.   
-        1: {.   
-          id: 1,     
-          email: 'homergabby@email.com',    
+    {             
+       entities: {.   
+          users: {.   
+            1: {.   
+              id: 1,     
+              email: 'homergabby@email.com',    
           username: 'papaya',
           name: 'maia', 
           artist: true,
@@ -35,25 +35,25 @@
         2: { 
           id: 2, 
           name: 'igor', 
-          `hometown: 'balitmore',`
-          `tour_dates: ['may 1, 2022', 'july 3, 2022'],  `
-          `user_id: 3,`
-          `song_id: 2,`
-         `},`
-       `},`
-       `songs: {`
-        `1: { `
-          `id: 1, `
-          `title: 'lilac', `
-          `artist_id: 1,`
-          `},`
-        `2: {`
-          `id: 2, `
-          `title: 'cats', `
-          `artist_id: 3, `
-          `}`
-        `}, `
-        `ui: {`
+          hometown: 'balitmore',
+          tour_dates: ['may 1, 2022', 'july 3, 2022'],  
+          user_id: 3,
+          song_id: 2,
+         },
+       },
+       songs: {
+        1: { 
+          id: 1, 
+          title: 'lilac', 
+          artist_id: 1,
+          },
+        2: {
+          id: 2, 
+          title: 'cats', 
+          artist_id: 3, 
+          }
+        }, 
+        ui: {
          `loading: true/false, `
          `modal: true/false`
         `}, `

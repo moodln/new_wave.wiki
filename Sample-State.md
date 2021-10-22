@@ -4,37 +4,37 @@
         1: {.   
           id: 1,     
           email: 'homergabby@email.com',    
-          `username: 'papaya',`
-          `name: 'maia', `
-          `artist: true,`
-         `},`
-        `2: { `
-          `id: 2, `
-          `email: 'moodln@email.com',`
-          `username: 'moodln',`
-          `name: 'maddie', `
-          `artist: false,`
-         `},`
-        `3: { 
-           `id: 3, `
-          `email: 'igor@email.com',`
-          `username: 'igorigor',`
-          `name: 'igor', `
-          `artist: true,`
-         `},`
-       `},`
-       `artists: {`
-        `1: { `
-          `id: 1, `
-          `name: 'maia', `
-          `hometown: 'new york',`
-          `tour_dates: null, `
-          `user_id: 1,`
-          `song_id: 1,`
-         `},
-        `2: { `
-          `id: 2, `
-          `name: 'igor', `
+          username: 'papaya',
+          name: 'maia', 
+          artist: true,
+         },
+        2: { 
+          id: 2, 
+          email: 'moodln@email.com',
+          username: 'moodln',
+          name: 'maddie', 
+          artist: false,
+         },
+        3: { 
+           id: 3, 
+          email: 'igor@email.com',
+          username: 'igorigor',
+          name: 'igor', 
+          artist: true,
+         },
+       },
+       artists: {
+        1: { 
+          id: 1, 
+          name: 'maia', 
+          hometown: 'new york',
+          tour_dates: null, 
+          user_id: 1,
+          song_id: 1,
+         },
+        2: { 
+          id: 2, 
+          name: 'igor', 
           `hometown: 'balitmore',`
           `tour_dates: ['may 1, 2022', 'july 3, 2022'],  `
           `user_id: 3,`

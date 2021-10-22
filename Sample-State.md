@@ -1,9 +1,9 @@
- `{`
-   `entities: {`
-      `users: {`
-        `1: { `
-          `id: 1, `
-          `email: 'homergabby@email.com',`
+ `{.        
+   entities: {.   
+      users: {.   
+        1: {.   
+          id: 1,     
+          email: 'homergabby@email.com',    
           `username: 'papaya',`
           `name: 'maia', `
           `artist: true,`

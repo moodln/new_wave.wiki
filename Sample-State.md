@@ -1,4 +1,4 @@
-{
+`{
   entities: {
      users: {
        1: { 
@@ -62,4 +62,4 @@
         songForm: ['Title cannot be blank'],
        }, 
        session: { currentUserId: 25 }
-}
+}`

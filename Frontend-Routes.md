@@ -3,6 +3,6 @@
 * Root 
   * App
     * `NavSidebar`
-    * `NavLinks`
-    * `CurrentUserBlurb`
+        * `NavLinks`
+        * `CurrentUserBlurb`
    

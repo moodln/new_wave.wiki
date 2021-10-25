@@ -2,7 +2,7 @@
 ---
 * Root 
   * App
-   * `NavSidebar`
+    * `NavSidebar`
     * `NavLinks`
     * `CurrentUserBlurb`
    

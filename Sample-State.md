@@ -31,7 +31,8 @@
           tour_dates: null, 
           user_id: 1,
           song_id: 1,
-          follower_id: [1, 3]
+          follower_id: [1, 3],
+          genre_id: 1
          },
         2: { 
           id: 2, 
@@ -40,7 +41,8 @@
           tour_dates: ['may 1, 2022', 'july 3, 2022'],  
           user_id: 3,
           song_id: 2,
-          follower_id: [2, 3]
+          follower_id: [2, 3],
+          genre_id: 1
          },
        },
        songs: {

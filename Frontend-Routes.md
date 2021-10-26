@@ -13,11 +13,11 @@ The following routes will be defined in the `App` Component, and will render the
 ## If not logged in:
 ---
 *`/`
-    * `SplashContent`
-        * `LoginHeader`
-        * `SignupHeader`
+  * `SplashContent`
+    * `LoginHeader`
+    * `SignupHeader`
 *`/login`
-    * `LoginForm`
+  * `LoginForm`
 ---
 
 Note: The main homepage for a logged in user looks almost identical for a logged out user. There is a separate component for the login page, and a modal for the sign up form. 

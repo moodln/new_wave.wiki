@@ -55,6 +55,18 @@
           artist_id: 3, 
           }
         }, 
+       genres: {
+        1: { 
+          id: 1, 
+          name: 'electronic', 
+          artist_id: [1, 2]
+          },
+        2: {
+          id: 2, 
+          title: 'jazz', 
+          artist_id: [3] 
+          }
+        }, 
         ui: {
          loading: true/false, 
          modal: true/false

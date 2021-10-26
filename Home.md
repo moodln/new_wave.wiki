@@ -7,6 +7,6 @@ Welcome to the new_wave wiki!
 - [Schema](https://github.com/moodln/new_wave/wiki/Schema) 
 - Backend Routes 
 - [Sample State](https://github.com/moodln/new_wave/wiki/Sample-State) 
-- Frontend Routes 
+- [Frontend Routes](https://github.com/moodln/new_wave/wiki/Frontend-Routes) 
 
 

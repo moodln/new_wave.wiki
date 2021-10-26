@@ -21,14 +21,15 @@
 
 ## `artists`
 
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `name`       | string    | not null, indexed, unique      |
-| `hometown`   | string    |                                |
-| `tour_dates` | integer   |                                |
-| `user_id`    | integer   | not null, indexed, foreign key |
-| `song_id`    | integer   | not null, indexed, foreign key |
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| `name`           | string    | not null, indexed, unique      |
+| `hometown`       | string    |                                |
+| `tour_dates`     | integer   |                                |
+| `user_id`        | integer   | not null, indexed, foreign key |
+| `song_id`        | integer   | not null, indexed, foreign key |
+| `follower_id`    | integer   | not null, indexed, foreign key |
 
 + index on `name, unique: true`
 + `user_id` references `users`

@@ -5,7 +5,7 @@ Welcome to the new_wave wiki!
 
 - [MVP List](https://github.com/moodln/new_wave/wiki/MVP-List)
 - [Schema](https://github.com/moodln/new_wave/wiki/Schema) 
-- Backend Routes 
+- [Backend Routes](https://github.com/moodln/new_wave/wiki/Backend-Routes) 
 - [Sample State](https://github.com/moodln/new_wave/wiki/Sample-State) 
 - [Frontend Routes](https://github.com/moodln/new_wave/wiki/Frontend-Routes) 
 

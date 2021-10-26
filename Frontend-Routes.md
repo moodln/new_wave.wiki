@@ -2,42 +2,40 @@
 ---
 * Root 
   * App
-    * `NavSidebar`
+    * `NavHeader`
         * `NavLinks`
         * `CurrentUserBlurb`
     * [Main Component]
-    * `RightBar`
+    * `Footer`
 ---
-The following routes will be defined in the `App` Component, and will render the components as the [Main Component] above. The `NavSideBar` and `RightBar` components are not rendered for the `/` or `/login` routes. 
+The following routes will be defined in the `App` Component, and will render the components as the [Main Component] above. 
 
 ## If not logged in:
 ---
 *`/`
     * `SplashContent`
         * `LoginHeader`
-        * `JoinPrompt`
+        * `SignupHeader`
 *`/login`
     * `LoginForm`
 ---
 
-Note: We cannot have a shared session form for signup/sign in as they are quite different from each other for Quacker.
+Note: The main homepage for a logged in user looks almost identical for a logged out user. There is a separate component for the login page, and a modal for the sign up form. 
 
 ## Either: 
 ---
 *`/explore`
     *`SearchBar`
-    *`PostsIndex`
-        *`PostsIndexItem`
+    *`GenreIndex`
+        *`GenreIndexItem`
 *`/users/:userId`
     *`ProfileBanner`
     *`UserInfo`
     *`ProfileTabs`
-        *`PostsIndex`
-            *`PostsIndexItem`
-*`/posts/:postId`
-    *`PostDetails`
-    *`RepliesIndex`
-        *`ReplyIndexItem`
-*`/replies/:replyId`
-    *`ParentPostDetails`
-    *`ReplyDetails`  
+        *`FollowingIndex`
+            *`FollowingIndexItem`
+*`/artists/:artisttId`
+    *`ArtistDetails`
+    *`AlbumIndex`
+        *`AlbumIndexItem`
+ 

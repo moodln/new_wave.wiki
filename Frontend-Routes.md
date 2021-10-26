@@ -16,6 +16,7 @@ The following routes will be defined in the `App` Component, and will render the
   * `SplashContent`
     * `LoginHeader`
     * `SignupHeader`
+
 *`/login`
   * `LoginForm`
 ---
@@ -25,17 +26,17 @@ Note: The main homepage for a logged in user looks almost identical for a logged
 ## Either: 
 ---
 *`/explore`
-    *`SearchBar`
-    *`GenreIndex`
-        *`GenreIndexItem`
+  *`SearchBar`
+  *`GenreIndex`
+    *`GenreIndexItem`
 *`/users/:userId`
-    *`ProfileBanner`
-    *`UserInfo`
-    *`ProfileTabs`
-        *`FollowingIndex`
-            *`FollowingIndexItem`
+  *`ProfileBanner`
+  *`UserInfo`
+  *`ProfileTabs`
+    *`FollowingIndex`
+        *`FollowingIndexItem`
 *`/artists/:artisttId`
-    *`ArtistDetails`
-    *`AlbumIndex`
-        *`AlbumIndexItem`
+  *`ArtistDetails`
+  *`AlbumIndex`
+    *`AlbumIndexItem`
  

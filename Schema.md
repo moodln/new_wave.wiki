@@ -34,6 +34,7 @@
 + index on `name, unique: true`
 + `user_id` references `users`
 + `song_id` references `songs`
++ `follower_id` references `users`
 
 ## `songs` 
 

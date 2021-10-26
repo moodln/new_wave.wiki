@@ -1,1 +1,31 @@
-backend routes go here
+## HTML 
+---
+* `GET /` `StaticPagesController#root`
+
+## API Endpoints 
+---
+
+## `users`
+
+* `GET /api/users/:id` returns details of a single user, their name, email, and profile picture 
+* `GET /api/users/artists_following` returns artists that a user is following, based on an association within the user model 
+* `POST /api/users` signs up a new user, returns current user information 
+* `PATCH /api/users/:id` edit a user (if current user matches :id)
+* `GET /api/users/search` allows for searching for users and artists (artists are users with an artist key of 'true')
+
+## `session`
+
+* `POST /api/session` log-in 
+* `DELETE /api/session` log-out 
+
+## `genres`
+
+* `GET /api/genres` returns all genres, used for home page and search index
+* `GET /api/genres/:id` returns information for a particular genre
+
+## `artists`
+
+* `GET /api/artists/:id` returns information for a particular artist, used for artist show page 
+
+
+

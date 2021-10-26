@@ -25,16 +25,19 @@ Note: The main homepage for a logged in user looks almost identical for a logged
 
 ## Either: 
 ---
+
 *`/explore`
   *`SearchBar`
   *`GenreIndex`
     *`GenreIndexItem`
+
 *`/users/:userId`
   *`ProfileBanner`
   *`UserInfo`
   *`ProfileTabs`
     *`FollowingIndex`
         *`FollowingIndexItem`
+
 *`/artists/:artisttId`
   *`ArtistDetails`
   *`AlbumIndex`

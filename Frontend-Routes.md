@@ -23,23 +23,23 @@ The following routes will be defined in the `App` Component, and will render the
 
 Note: The main homepage for a logged in user looks almost identical for a logged out user. There is a separate component for the login page, and a modal for the sign up form. 
 
-## Either: 
 ---
 
-*`/explore`
-  *`SearchBar`
-  *`GenreIndex`
-    *`GenreIndexItem`
 
-*`/users/:userId`
-  *`ProfileBanner`
-  *`UserInfo`
-  *`ProfileTabs`
-    *`FollowingIndex`
-        *`FollowingIndexItem`
+* `/explore`
+  * `SearchBar`
+  * `GenreIndex`
+    * `GenreIndexItem`
 
-*`/artists/:artisttId`
-  *`ArtistDetails`
-  *`AlbumIndex`
-    *`AlbumIndexItem`
+* `/users/:userId`
+  * `ProfileBanner`
+  * `UserInfo`
+  * `ProfileTabs`
+    * `FollowingIndex`
+        * `FollowingIndexItem`
+
+* `/artists/:artisttId`
+  * `ArtistDetails`
+  * `AlbumIndex`
+    * `AlbumIndexItem`
  

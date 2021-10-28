@@ -19,6 +19,8 @@
 + index on `name` 
 + index on `session_token, unique:true`
 
+// `Users` will have an `artists_following` association, through the `user.id` and the artists' `follower_id`
+
 ## `artists`
 
 | column name      | data type | details                        |
@@ -30,7 +32,6 @@
 | `user_id`        | integer   | not null, indexed, foreign key |
 | `song_id`        | integer   | not null, indexed, foreign key |
 | `follower_id`    | integer   | not null, indexed, foreign key |
-| `genre_id`       | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
@@ -38,11 +39,11 @@
 + index on `user_id` 
 + index on `song_id` 
 + index on `follower_id` 
-+ index on `genre_id`
-+ `genre_id` references `genres`
 + `user_id` references `users`
 + `song_id` references `songs`
 + `follower_id` references `users`
+
+// `Artists` will have a `genres` association and a `songs` association, through the `artist_id` in the `genres` and `songs` tables, respectively 
 
 ## `songs` 
 
@@ -50,11 +51,13 @@
 |--------------|------------|--------------------------------|
 | `id`         | integer    | not null, primary key          |
 | `title`      | string     | not null, indexed              |
+| `album`      | string     | not null, indexed              |
 | `artist_id`  | integer    | not null, indexed, foreign key |
 | `created_at` | datetime   | not null                       |
 | `updated_at` | datetime   | not null                       |
 
 + index on `title, not null`
++ index on `album, not null`
 + index on `artist_id`
 + `artist_id` references `artists`
 

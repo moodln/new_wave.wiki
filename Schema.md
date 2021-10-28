@@ -21,30 +21,6 @@
 
 // `Users` will have an `artists_following` association, through the `user.id` and the artists' `follower_id`
 
-## `artists`
-
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| `id`             | integer   | not null, primary key          |
-| `name`           | string    | not null, indexed, unique      |
-| `hometown`       | string    |                                |
-| `tour_dates`     | integer   |                                |
-| `user_id`        | integer   | not null, indexed, foreign key |
-| `song_id`        | integer   | not null, indexed, foreign key |
-| `follower_id`    | integer   | not null, indexed, foreign key |
-| `created_at`     | datetime  | not null                       |
-| `updated_at`     | datetime  | not null                       |
-
-+ index on `name, unique: true`
-+ index on `user_id` 
-+ index on `song_id` 
-+ index on `follower_id` 
-+ `user_id` references `users`
-+ `song_id` references `songs`
-+ `follower_id` references `users`
-
-// `Artists` will have a `genres` association and a `songs` association, through the `artist_id` in the `genres` and `songs` tables, respectively 
-
 ## `songs` 
 
 | column name  | data type  | details                        |

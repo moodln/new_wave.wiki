@@ -21,8 +21,10 @@
 + index on `session_token, unique:true`
 + index on `artist_id`, allow_nil 
 
-// `Users` will have an `artists_following` self-join association through the `user.id` and `artist_id` in the `users` table. 
-// `Users` will have a 'genres_liked` association through the `user_id` in the `genres_joins_table`. 
+// `Users` will have an `artists_following` self-join association through the `user.id` and `artist_id` in the `users` table.
+ 
+// `Users` will have a `genres_liked` association through the `user_id` in the `genres_joins_table`.
+ 
 // `User` show page will change based on the boolean value of the `artist` key. If true, the show page will include the user's songs and albums, otherwise, the show page will include the artists that the user is following, along with their preferred genres.
 
 ## `songs` 

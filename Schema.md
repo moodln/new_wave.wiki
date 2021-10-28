@@ -11,6 +11,7 @@
 | `password_digest` | string    | not null                             |
 | `session_token`   | string    | not null, indexed, unique            |
 | `artist`          | boolean   | not null, default: false             |
+| `artist_id`       | integer   | indexed, foreign key                 |
 | `created_at`      | datetime  | not null                             |
 | `updated_at`      | datetime  | not null                             |
 
@@ -18,8 +19,9 @@
 + index on `username, unique: true, limit: 15`
 + index on `name` 
 + index on `session_token, unique:true`
++ index on `artist_id`, allow_nil 
 
-// `Users` will have an `artists_following` association, through the `user.id` and the artists' `follower_id`
+// `Users` will have an `artists_following` self-join association through the `user.id` and `artist_id` in the `users` table 
 
 ## `songs` 
 

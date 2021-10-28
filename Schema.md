@@ -23,7 +23,7 @@
 
 // `Users` will have an `artists_following` self-join association through the `user.id` and `artist_id` in the `users` table.
  
-// `Users` will have a `genres_liked` association through the `user_id` in the `genres_joins_table`.
+// `Users` will have a `genres_liked` association through the `user_id` in the `genres_joins` table.
  
 // `User` show page will change based on the boolean value of the `artist` key. If true, the show page will include the user's songs and albums, otherwise, the show page will include the artists that the user is following, along with their preferred genres.
 
@@ -42,7 +42,7 @@
 + index on `album, not null`
 + index on `artist_id`
 + `artist_id` references `artists`
-+ has_many `genres` through `genres_joins_table`, `song_id`
++ has_many `genres` through `genres_joins`, `song_id`
 
 
 ## `genres` 
@@ -59,7 +59,7 @@
 + has_many `songs`, through `joins_table`, `genre_id`
 
 
-## `genres_joins_table` 
+## `genres_joins` 
 
 | column name  | data type  | details                        |
 |--------------|------------|--------------------------------|

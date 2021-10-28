@@ -31,12 +31,18 @@
 | `song_id`        | integer   | not null, indexed, foreign key |
 | `follower_id`    | integer   | not null, indexed, foreign key |
 | `genre_id`       | integer   | not null, indexed, foreign key |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
 
 + index on `name, unique: true`
++ index on `user_id` 
++ index on `song_id` 
++ index on `follower_id` 
++ index on `genre_id`
++ `genre_id` references `genres`
 + `user_id` references `users`
 + `song_id` references `songs`
 + `follower_id` references `users`
-+ `genre_id` references `genres`
 
 ## `songs` 
 
@@ -45,8 +51,11 @@
 | `id`         | integer    | not null, primary key          |
 | `title`      | string     | not null, indexed              |
 | `artist_id`  | integer    | not null, indexed, foreign key |
+| `created_at` | datetime   | not null                       |
+| `updated_at` | datetime   | not null                       |
 
 + index on `title, not null`
++ index on `artist_id`
 + `artist_id` references `artists`
 
 ## `genres` 
@@ -56,6 +65,9 @@
 | `id`         | integer    | not null, primary key          |
 | `name`       | string     | not null, indexed              |
 | `artist_id`  | integer    | not null, indexed, foreign key |
+| `created_at` | datetime   | not null                       |
+| `updated_at` | datetime   | not null                       |
 
 + index on `name, not null`
++ index on `artist_id`
 + `artist_id` references `artists`

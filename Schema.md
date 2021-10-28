@@ -21,7 +21,9 @@
 + index on `session_token, unique:true`
 + index on `artist_id`, allow_nil 
 
-// `Users` will have an `artists_following` self-join association through the `user.id` and `artist_id` in the `users` table 
+// `Users` will have an `artists_following` self-join association through the `user.id` and `artist_id` in the `users` table. 
+// `Users` will have a 'genres_liked` association through the `user_id` in the `genres_joins_table`. 
+// `User` show page will change based on the boolean value of the `artist` key. If true, the show page will include the user's songs and albums, otherwise, the show page will include the artists that the user is following, along with their preferred genres.
 
 ## `songs` 
 
@@ -38,7 +40,7 @@
 + index on `album, not null`
 + index on `artist_id`
 + `artist_id` references `artists`
-+ has_many `genres` through `joins_table`, `song_id`
++ has_many `genres` through `genres_joins_table`, `song_id`
 
 
 ## `genres` 
@@ -55,12 +57,13 @@
 + has_many `songs`, through `joins_table`, `genre_id`
 
 
-## `song_genres_table` 
+## `genres_joins_table` 
 
 | column name  | data type  | details                        |
 |--------------|------------|--------------------------------|
 | `id`         | integer    | not null, primary key          |
 | `song_id`    | string     | not null, indexed, foreign key |
 | `genre_id`   | integer    | not null, indexed, foreign key |
+| `user_id`    | integer    | not null, indexed, foreign key |
 | `created_at` | datetime   | not null                       |
 | `updated_at` | datetime   | not null                       |

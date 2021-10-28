@@ -28,7 +28,7 @@
 | `id`         | integer    | not null, primary key          |
 | `title`      | string     | not null, indexed              |
 | `album`      | string     | not null, indexed              |
-| `artist_id`  | integer    | not null, indexed, foreign key |
+| `artist_id   | integer    | not null, indexed, foreign key |
 | `created_at` | datetime   | not null                       |
 | `updated_at` | datetime   | not null                       |
 
@@ -36,6 +36,8 @@
 + index on `album, not null`
 + index on `artist_id`
 + `artist_id` references `artists`
++ has_many `genres` through `joins_table`, `song_id`
+
 
 ## `genres` 
 
@@ -43,10 +45,20 @@
 |--------------|------------|--------------------------------|
 | `id`         | integer    | not null, primary key          |
 | `name`       | string     | not null, indexed              |
-| `artist_id`  | integer    | not null, indexed, foreign key |
 | `created_at` | datetime   | not null                       |
 | `updated_at` | datetime   | not null                       |
 
 + index on `name, not null`
-+ index on `artist_id`
-+ `artist_id` references `artists`
++ index on `song_id`
++ has_many `songs`, through `joins_table`, `genre_id`
+
+
+## `song_genres_table` 
+
+| column name  | data type  | details                        |
+|--------------|------------|--------------------------------|
+| `id`         | integer    | not null, primary key          |
+| `song_id`    | string     | not null, indexed, foreign key |
+| `genre_id`   | integer    | not null, indexed, foreign key |
+| `created_at` | datetime   | not null                       |
+| `updated_at` | datetime   | not null                       |

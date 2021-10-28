@@ -8,7 +8,8 @@
 ## `users`
 
 * `GET /api/users/:id` returns details of a single user, their name, email, and profile picture 
-* `GET /api/users/artistsFollowing` returns artists that a user is following, based on an association within the user model 
+* `GET /api/users/artistsFollowing` returns artists that a user is following, based on an association within the user model
+* `GET /api/users/genresLikes` returns genres that a user is following, based on the association within the genresJoins table 
 * `POST /api/users` signs up a new user, returns current user information 
 * `PATCH /api/users/:id` edit a user (if current user matches :id)
 * `GET /api/users/search` allows for searching for users and artists (artists are users with an artist key of 'true')

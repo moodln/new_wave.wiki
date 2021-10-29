@@ -7,7 +7,7 @@
 | `id`              | integer   | not null, primary key                |
 | `email`           | string    | not null, indexed, unique            |
 | `username`        | string    | not null, indexed, unique, limit: 15 |
-| `name`            | string    | not null, indexed                    |
+| `name`            | string    |                                      |
 | `password_digest` | string    | not null                             |
 | `session_token`   | string    | not null, indexed, unique            |
 | `artist`          | boolean   | not null, default: false             |
@@ -20,6 +20,7 @@
 + index on `name` 
 + index on `session_token, unique:true`
 + index on `artist_id`, allow_nil 
++ `name` defaults to value of `username` unless otherwise specified
 
 // `Users` will have an `artists_following` self-join association through the `user.id` and `artist_id` in the `users` table.
  

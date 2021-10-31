@@ -31,22 +31,33 @@
  
 // `User` show page will change based on the boolean value of the `artist` key. If true, the show page will include the user's songs and albums, otherwise, the show page will include the artists that the user is following, along with their preferred genres.
 
+## `albums` 
+
+| column name  | data type  | details                        |
+|--------------|------------|--------------------------------|
+| `id`         | integer    | not null, primary key          |
+| `title`      | string     | not null.                      |
+| `artist_id`  | integer    | not null, indexed, foreign key |
+| `created_at` | datetime   | not null                       |
+| `updated_at` | datetime   | not null                       |
+
++ index on `artist_id, not null`
++ `artist_id` references `users`
++ has_many `genres` through `genre_joins`, `album_id`
+
 ## `songs` 
 
 | column name  | data type  | details                        |
 |--------------|------------|--------------------------------|
 | `id`         | integer    | not null, primary key          |
 | `title`      | string     | not null, indexed              |
-| `album`      | string     | not null, indexed              |
-| `artist_id`  | integer    | not null, indexed, foreign key |
+| `album_id`   | integer    | not null, indexed, foreign key |
 | `created_at` | datetime   | not null                       |
 | `updated_at` | datetime   | not null                       |
 
 + index on `title, not null`
-+ index on `album, not null`
-+ index on `artist_id`
-+ `artist_id` references `artists`
-+ has_many `genres` through `genre_joins`, `song_id`
++ index on `album_id, not null`
++ `album_id` references `albums`
 
 
 ## `genres` 
@@ -59,8 +70,7 @@
 | `updated_at` | datetime   | not null                       |
 
 + index on `name, not null`
-+ index on `song_id`
-+ has_many `songs`, through `genre_joins`, `genre_id`
++ has_many `albums`, through `genre_joins`, `genre_id`
 
 
 ## `genre_joins` 
@@ -68,8 +78,12 @@
 | column name  | data type  | details                        |
 |--------------|------------|--------------------------------|
 | `id`         | integer    | not null, primary key          |
-| `song_id`    | string     | not null, indexed, foreign key |
+| `album_id`   | string     | not null, indexed, foreign key |
 | `genre_id`   | integer    | not null, indexed, foreign key |
 | `user_id`    | integer    | not null, indexed, foreign key |
 | `created_at` | datetime   | not null                       |
 | `updated_at` | datetime   | not null                       |
+
++ index on `album_id, not null`
++ index on `genre_id, not null`
++ index on `user_id, not null`

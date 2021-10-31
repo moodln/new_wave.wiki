@@ -3,70 +3,74 @@
           users: {.   
             1: {.   
               id: 1,     
-              email: 'homergabby@email.com',    
-              username: 'papaya',
-              name: 'maia', 
+              email: 'placeholder@email.com',    
+              username: 'Bowery Electric',
+              name: 'Bowery Electric', 
+              location: New York, New York,
+              about: '',
+              img_url: 'https://f4.bcbits.com/img/0008364587_21.jpg',
               artist: true,
+              artist_id: 1               
            },
             2: { 
               id: 2, 
               email: 'moodln@email.com',
               username: 'moodln',
               name: 'maddie', 
+              location: 'New York, New York',
+              about: '',
+              img_url: '',
               artist: false,
+              artist_id: ''  
             },
             3: { 
               id: 3, 
-              email: 'igor@email.com',
-              username: 'igorigor',
-              name: 'igor', 
+              email: 'testing@email.com',
+              username: 'Cindy Lee',
+              name: 'Cindy Lee', 
+              location: Toronto, Ontario,
+              about: '',
+              img_url: 'https://f4.bcbits.com/img/0012259842_21.jpg',
               artist: true,
+              artist_id: 2 
             },
           },
-          artists: {
+          albums: {
             1: { 
               id: 1, 
-              name: 'maia', 
-              hometown: 'new york',
-              tourDates: [], 
-              userId: 1,
-              songId: 1,
-              followerId: [1, 3],
-              genreId: 1
-            },
-            2: { 
-              id: 2, 
-              name: 'igor', 
-              hometown: 'balitmore',
-              tourDates: ['may 1, 2022', 'july 3, 2022'],  
-              userId: 3,
-              songId: 2,
-              followerId: [2, 3],
-              genreId: 1
-            },
-          },
-          songs: {
-            1: { 
-              id: 1, 
-              title: 'lilac', 
+              title: 'Beat', 
               artistId: 1,
             },
             2: {
               id: 2, 
-              title: 'cats', 
-              artistId: 3, 
+              title: 'Act of Tenderness', 
+              artistId: 2, 
+            }
+          }, 
+          songs: {
+            1: { 
+              id: 1, 
+              title: 'Act of Tenderness', 
+              order: 1,
+              albumId: 2,
+            },
+            2: {
+              id: 2, 
+              title: 'Empty Words',
+              order: 2, 
+              albumId: 1 
             }
           }, 
           genres: {
             1: { 
               id: 1, 
-              name: 'electronic', 
-              artistId: [1, 2]
+              name: 'rock, 
+              artistId: [1]
             },
             2: {
               id: 2, 
-              title: 'jazz', 
-              artistId: [3] 
+              title: 'ambient', 
+              artistId: [2] 
             }
           }, 
        ui: {

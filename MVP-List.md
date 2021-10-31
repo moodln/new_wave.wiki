@@ -11,7 +11,7 @@ new wave is a clone of Bandcamp - an online platform where artists can share the
 - Users cannot use certain features without logging in 
 - Users can make searches without logging in
 
-## 3. Artist Page / User Show Page (CRUD) (1 day)
+## 3. Artist Page / User Show Page (CRUD) (2 days)
 - For both pages: 
    - Can upload a profile image 
    - Can edit and will display profile info (name, location, about me)
@@ -31,7 +31,7 @@ new wave is a clone of Bandcamp - an online platform where artists can share the
       - Genre modal will allow users to follow or unfollow genres 
    - Artist tab includes profile picture from artist's page which, when clicked, will bring the user to that artist's show page 
 
-## 4. Song Player (2 days) 
+## 4. Song Player (1 day) 
 - Allows users to listen to music from specified artists
 - Includes a pause button
 

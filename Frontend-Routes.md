@@ -38,8 +38,10 @@ Note: The main homepage for a logged in user looks almost identical for a logged
     * `FollowingIndex`
         * `FollowingIndexItem`
 
-* `/artists/:artisttId`
+* `/users/:artistId`
   * `ArtistDetails`
+* `/users/:artistId/albums`
   * `AlbumIndex`
-    * `AlbumIndexItem`
+* `/users/:artistId/albums/:albumId`
+  * `AlbumIndexItem`
  

@@ -4,8 +4,13 @@ new wave is a clone of Bandcamp - an online platform where artists can share the
 
 ## 2. Splash/User Authentication (2 days)
 - Sign up page will differ between artists and fans 
-- Sign up page for fans will ask for artist preferences 
-- Home page will differ slightly between logged in and logged out users (logged in users will have a home page which displays their preferences)
+   - Both sign up pages will ask for username, email, password
+   - Sign up page for fans will ask genre preferences 
+   - Sign up page for artists will ask for the artist's genre and location     
+- Home page will differ slightly between logged in and logged out users
+   - Logged out users will have links displayed to log in or sign up
+   - Logged in users will have a link to their profile
+   - The body of the home page remains the same between logged in and logged out users 
 - Users can use a demo login with full access to the site rather than creating a new account 
 - Appropriate error messages will be displayed during login process when applicable 
 - Users cannot use certain features without logging in 
@@ -34,10 +39,12 @@ new wave is a clone of Bandcamp - an online platform where artists can share the
 ## 4. Song Player (1 day) 
 - Allows users to listen to music from specified artists
 - Includes a pause button
+- Will be included on the artist's album show page and the new_wave index/splash page
 
 ## 5. Search (2 days) 
 - Users can search for artists by their name or song name 
 - Clicking on a result from the search takes you to that page
+- Has a default dropdown that allows users to search by genre
 
 ## 6. Upload/Download songs (2 days) 
 - Users can download songs from an artist 

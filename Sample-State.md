@@ -64,13 +64,25 @@
           genres: {
             1: { 
               id: 1, 
-              name: 'rock, 
-              artistId: [1]
+              name: 'rock'
             },
             2: {
               id: 2, 
-              title: 'ambient', 
-              artistId: [2] 
+              title: 'ambient'
+            }
+          },
+          genreJoins: {
+            1: { 
+              id: 1, 
+              albumId: 1, 
+              genreId: 2,
+              userId: 2
+            },
+            2: {
+              id: 2, 
+              albumId: 2, 
+              genreId: 1,
+              userId: 2
             }
           }, 
        ui: {

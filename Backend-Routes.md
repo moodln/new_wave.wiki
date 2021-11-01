@@ -7,7 +7,7 @@
 
 ## `users`
 
-* `GET /api/users/:id` returns details of a single user - their name, email, and profile picture, as well as any artists they are following and genres they have liked  (through the `followees` and `genresLiked` associations), or their albums and followers (if they are an artist)
+* `GET /api/users/:id` returns details of a single user - their name, email, and profile picture, as well as any artists they are following and genres they have liked  (through the `followees` and `genresLiked` associations), or their `albums` and `followers` (if they are an artist)
 * `POST /api/users` signs up a new user, returns current user information 
 * `PATCH /api/users/:id` edit a user (if current user matches :id)
 * `GET /api/users/search` allows for searching for users and artists (artists are users with an artist key of 'true')

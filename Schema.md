@@ -11,7 +11,6 @@
 | `location`        | string    |                                      |
 | `about`           | text      |                                      |
 | `img_url`         | text      |                                      |
-| `artist`          | boolean   | not null, default: false             |
 | `artist_id`       | integer   | indexed, foreign key                 |
 | `password_digest` | string    | not null                             |
 | `session_token`   | string    | not null, indexed, unique            |
@@ -52,7 +51,6 @@
 |--------------|------------|--------------------------------|
 | `id`         | integer    | not null, primary key          |
 | `title`      | string     | not null, indexed              |
-| `order`      | integer    | not null              |
 | `album_id`   | integer    | not null, indexed, foreign key |
 | `created_at` | datetime   | not null                       |
 | `updated_at` | datetime   | not null                       |
@@ -82,10 +80,8 @@
 | `id`         | integer    | not null, primary key          |
 | `album_id`   | string     | not null, indexed, foreign key |
 | `genre_id`   | integer    | not null, indexed, foreign key |
-| `user_id`    | integer    | not null, indexed, foreign key |
 | `created_at` | datetime   | not null                       |
 | `updated_at` | datetime   | not null                       |
 
 + index on `album_id, not null`
 + index on `genre_id, not null`
-+ index on `user_id, not null`

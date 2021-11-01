@@ -19,7 +19,7 @@
 
 ## `albums`
 
-* `GET /api/albums/:id/songs` returns all songs for a particular album, used for artist show page and search index
+* `GET /api/albums/:id` returns all songs for a particular album, used for artist show page and search index
 
 ## `songs` 
 

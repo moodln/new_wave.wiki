@@ -25,7 +25,7 @@
 + index on `artist_id`, allow_nil 
 + `name` defaults to value of `username` unless otherwise specified
 
-// `Users` will have a `followers` and `followee` many-to-many self-join association through the `user.id` and `artist_id` in the `users` table.
+// `Users` will have a `followers` and `followees` many-to-many self-join association through the `user.id` and `artist_id` in the `users` table.
  
 // `Users` will have a `genres_liked` association through the `user_id` in the `genre_joins` table.
  

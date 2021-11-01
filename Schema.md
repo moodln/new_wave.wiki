@@ -44,6 +44,7 @@
 + index on `artist_id, not null`
 + `artist_id` references `users`
 + has_many `genres` through `genre_joins`, `album_id`
++ has_many `songs` through `songs`, `album_id`
 
 ## `songs` 
 

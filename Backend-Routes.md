@@ -17,9 +17,12 @@
 * `POST /api/session` log-in 
 * `DELETE /api/session` log-out 
 
+## `albums`
+
+* `GET /api/albums/songs` returns all songs for a particular album, used for artist show page and search index
+
 ## `songs` 
 
-* `GET /api/songs/albumId` returns all songs for a particular album, used for artist show page and search index
 * `GET /api/songs/:id` returns information for a particular song, used for playing song on artist or home page
 
 ## `genres`

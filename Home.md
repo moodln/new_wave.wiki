@@ -1,4 +1,4 @@
-Welcome to the [new_wave] wiki!
+Welcome to the [new_wave]() wiki!
 
 ## **new wave design docs**
 ---

@@ -41,14 +41,14 @@ new wave is a clone of Bandcamp - an online platform where artists can share the
 - Includes a pause button
 - Will be included on the artist's album show page and the new_wave index/splash page
 
-## 5. Search (2 days) 
+## 5. Upload/Download songs (2 days) 
+- Users can download songs from an artist 
+- Artists can upload songs
+
+## 6. Search (2 days) 
 - Users can search for artists by their name or song name 
 - Clicking on a result from the search takes you to that page
 - Has a default dropdown that allows users to search by genre
-
-## 6. Upload/Download songs (2 days) 
-- Users can download songs from an artist 
-- Artists can upload songs
 
 ## 7. Production README (0.5 days)
 

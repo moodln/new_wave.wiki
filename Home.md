@@ -1,4 +1,4 @@
-Welcome to the [new_wave](https://github.com/moodln/new_wave/wiki/) wiki!
+Welcome to the [new_wave](https://newwwave.herokuapp.com/#/) wiki!
 
 ## **new wave design docs**
 ---
